@@ -1,0 +1,858 @@
+{
+  "totalCount": 46,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06787118",
+          "briefTitle": "Study Assessing the Efficacy and Safety of cANnabidiol Oral Solution for Joint Pain of Adjuvant enDOcrine theRApy in Patients With Early Breast Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Breast Cancer Stage I",
+            "Breast Cancer Stage II",
+            "Breast Cancer Stage III",
+            "HR+ Breast Cancer",
+            "AI-related Musculoskeletal Pain"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE3"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04428203",
+          "briefTitle": "Epidiolex (CBD) in Patients With Biochemically Recurrent Prostate Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Prostate Cancer Recurrent",
+            "Prostate Cancer",
+            "Prostate Adenocarcinoma"
+          ],
+          "keywords": [
+            "Prostate",
+            "Rising PSA",
+            "CBD Oil",
+            "Epidiolex"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03763851",
+          "briefTitle": "Cannabis Oil and Radiation Therapy for the Management of Pain"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Metastatic Prostate Cancer",
+            "Lung Cancer",
+            "Breast Cancer"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04585841",
+          "briefTitle": "The Effect of Cannabidiol on Lean Body Mass in Patients Receiving Chemotherapy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Lean Body Mass",
+            "Cannabis",
+            "Cancer",
+            "Nausea",
+            "Cachexia",
+            "Emesis",
+            "Appetitive Behavior"
+          ],
+          "keywords": [
+            "Cannabidiol",
+            "Cancer cachexia",
+            "Nausea",
+            "Emesis",
+            "Lean Body Mass",
+            "Oxaliplatin",
+            "Paclitaxel",
+            "Appetite",
+            "Adult",
+            "Quality of life",
+            "Taste alteration"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01812603",
+          "briefTitle": "A Safety Study of Sativex in Combination With Dose-intense Temozolomide in Patients With Recurrent Glioblastoma"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cancer"
+          ],
+          "keywords": [
+            "Cancer",
+            "Safety"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01812616",
+          "briefTitle": "A Safety Study of Sativex Compared With Placebo (Both With Dose-intense Temozolomide) in Recurrent Glioblastoma Patients"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cancer"
+          ],
+          "keywords": [
+            "Cancer",
+            "Safety"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07549256",
+          "briefTitle": "Cannabidiol for Pain Relief of Patients With End-stage mCRPC"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Metastatic Castration Resistant Prostate Cancer (mCRPC)"
+          ],
+          "keywords": [
+            "Cannabidiol",
+            "CBD",
+            "Prostate cancer",
+            "Adjuvant palliative therapy",
+            "Cannabis",
+            "Metastatic castration resistant prostate cancer",
+            "mCRPC"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04754399",
+          "briefTitle": "Cannabidiol (CBD) for Treatment of Aromatase Inhibitor-Associated Arthralgias"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Arthralgia",
+            "Breast Cancer"
+          ],
+          "keywords": [
+            "Cannabidiol"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02544763",
+          "briefTitle": "A Randomized Controlled Trial of Cannabidiol (GWP42003-P, CBD) for Seizures in Tuberous Sclerosis Complex (GWPCARE6)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Tuberous Sclerosis Complex",
+            "Seizures"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE3"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01337089",
+          "briefTitle": "Long Term Safety of Sativex Oromucosal Spray (Sativex\u00ae; Nabiximols) as Adjunctive Therapy in Patients With Uncontrolled Persistent Chronic Cancer Related Pain"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain",
+            "Advanced Cancer"
+          ],
+          "keywords": [
+            "Cancer pain",
+            "Opioid therapy",
+            "Inadequate analgesia",
+            "Optimized chronic opioid therapy"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE3"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01361607",
+          "briefTitle": "Sativex\u00ae for Relieving Persistent Pain in Patients With Advanced Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain",
+            "Advanced Cancer"
+          ],
+          "keywords": [
+            "Cancer pain",
+            "Opioid therapy",
+            "Inadequate analgesia",
+            "Optimized chronic opioid therapy"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE3"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01424566",
+          "briefTitle": "A Two-Part Study of Sativex\u00ae Oromucosal Spray for Relieving Uncontrolled Persistent Pain in Patients With Advanced Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain",
+            "Advanced Cancer"
+          ],
+          "keywords": [
+            "Cancer pain",
+            "Opioid therapy",
+            "Inadequate analgesia",
+            "Optimized chronic opioid therapy"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE3"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04447846",
+          "briefTitle": "Novel Cognitive Treatment Targets for Epidiolex in Sturge- Weber Syndrome"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sturge-Weber Syndrome"
+          ],
+          "keywords": [
+            "Sturge-Weber Syndrome",
+            "SWS",
+            "Cognitive impairments"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06533657",
+          "briefTitle": "Unique Treatment of Oncology Pain in Advanced Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cancer Pain"
+          ],
+          "keywords": [
+            "Cannabinoid",
+            "Safety and Tolerability",
+            "Preliminary Efficacy",
+            "Opioid-sparing"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02432612",
+          "briefTitle": "A Study to Assess the Pharmacokinetic (PK) Properties of Sativex\u00ae in Patients With Advanced Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Advanced Cancer"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00530764",
+          "briefTitle": "A Study of Sativex\u00ae for Pain Relief in Patients With Advanced Malignancy."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Palliative Care",
+            "Pain",
+            "Cancer"
+          ],
+          "keywords": [
+            "Pain",
+            "Cancer",
+            "Palliative"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02332655",
+          "briefTitle": "Cannabidiol Expanded Access Study in Medically Refractory Sturge-Weber Syndrome"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sturge-Weber Syndrome"
+          ],
+          "keywords": [
+            "Sturge-Weber syndrome",
+            "SWS",
+            "Drug resistant epilepsy"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04808531",
+          "briefTitle": "NanaBis\u2122 an Oro-buccal Administered delta9-Tetrahydrocannabinol (d9-THC) & Cannabidiol (CBD) Medicine for the Management of Bone Pain From Metastatic Cancers"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cancer Related Pain"
+          ],
+          "keywords": [
+            "Cannabis based medicine",
+            "d9-tetrahydrocannabinol",
+            "Cannabidiol",
+            "Cancer Pain",
+            "Cancer Bone Pain",
+            "Treatment",
+            "Monotherapy",
+            "Nanoparticle",
+            "Tetrahydrocannabinol"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE3"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05753007",
+          "briefTitle": "A Clinical Trial of a Hemp-Derived, High Cannabidiol Product for Anxiety in Glioblastoma Patients"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Glioblastoma"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03948074",
+          "briefTitle": "Cannabis For Cancer-Related Symptoms"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain",
+            "Nausea",
+            "Anxiety",
+            "Sleep Disturbance"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04485104",
+          "briefTitle": "Assessment of Adjunctive Cannabidiol Oral Solution (GWP42003-P) in Children With Tuberous Sclerosis Complex (TSC), Dravet Syndrome (DS), or Lennox-Gastaut Syndrome (LGS) Who Experience Inadequately-controlled Seizures"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Seizure in Participants With Tuberous Sclerosis Complex",
+            "Seizure in Participants With Dravet Syndrome",
+            "Seizure in Participants With Lennox-Gastaut Syndrome"
+          ],
+          "keywords": [
+            "Epilepsy",
+            "Seizures",
+            "Infantile Spasms",
+            "Pediatric",
+            "Children",
+            "Infants",
+            "Cannabidiol oral solution",
+            "GWP42003-P",
+            "Tuberous Sclerosis Complex",
+            "TSC",
+            "Tuberous Sclerosis",
+            "Cannabidiol",
+            "Epidiolex",
+            "CBD",
+            "Seizure",
+            "Child",
+            "TSC1",
+            "TSC2",
+            "Tuberous Sclerosis 1",
+            "Tuberous Sclerosis 2",
+            "Lennox-Gastaut Syndrome",
+            "Dravet Syndrome"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE3"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06731894",
+          "briefTitle": "Phytocannabinoids for Reducing Chronic Chemotherapy-Induced Peripheral Neuropathy in Breast and Colon Cancer Survivors"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Breast Carcinoma",
+            "Chemotherapy-Induced Peripheral Neuropathy",
+            "Colon Carcinoma"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01262651",
+          "briefTitle": "Sativex\u00ae for Relieving Persistent Pain in Participants With Advanced Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain",
+            "Advanced Cancer"
+          ],
+          "keywords": [
+            "Cancer pain",
+            "Opioid therapy",
+            "Inadequate analgesia",
+            "Optimized chronic opioid therapy"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE3"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05410717",
+          "briefTitle": "CLDN6/GPC3/Mesothelin/AXL-CAR-NK Cell Therapy for Advanced Solid Tumors"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Stage IV Ovarian Cancer",
+            "Testis Cancer, Refractory",
+            "Endometrial Cancer Recurrent",
+            "CAR NK"
+          ],
+          "keywords": [
+            "Solid tumor",
+            "Claudin6",
+            "CAR NK",
+            "GPC3",
+            "Mesothelin",
+            "AXL",
+            "Cannabidiol",
+            "Nicotinamide adenine dinucleotide",
+            "IL7",
+            "CCL19",
+            "PD1 antibody",
+            "PDL1 antibody",
+            "CTLA1 antibody"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03607643",
+          "briefTitle": "A Study of the Efficacy of Cannabidiol in Patients With Multiple Myeloma, Glioblastoma Multiforme, and GI Malignancies"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cancer of Pancreas",
+            "Cancer of Liver",
+            "Cancer of Rectum",
+            "Cancer of Colon",
+            "Cancer, Gall Bladder",
+            "Myeloma Multiple",
+            "Glioblastoma Multiforme"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02544750",
+          "briefTitle": "An Open-label Extension Trial of Cannabidiol (GWP42003-P, CBD) for Seizures in Tuberous Sclerosis Complex (GWPCARE6)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Tuberous Sclerosis Complex",
+            "Seizures"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE3"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06266611",
+          "briefTitle": "Cannabis for Palliative Care in Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep",
+            "Anxiety",
+            "Depression",
+            "Pain"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06518434",
+          "briefTitle": "A Pilot Study on the Effect of Cannabis Oil in Untreatable Liver Cancer Patients"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Hepatocellular Carcinoma",
+            "Cannabis"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05754840",
+          "briefTitle": "CANnabinoids in Pediatric ONCology"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Childhood Cancer",
+            "Cancer"
+          ],
+          "keywords": [
+            "cannabinoids",
+            "CBD",
+            "THC",
+            "pediatrics",
+            "cannabis"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03944447",
+          "briefTitle": "Outcomes Mandate National Integration With Cannabis as Medicine"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Chronic Pain",
+            "Chronic Pain Syndrome",
+            "Chronic Pain Due to Injury",
+            "Chronic Pain Due to Trauma",
+            "Fibromyalgia",
+            "Seizures",
+            "Hepatitis C",
+            "Cancer",
+            "Crohn Disease",
+            "HIV/AIDS",
+            "Multiple Sclerosis",
+            "Traumatic Brain Injury",
+            "Sickle Cell Disease",
+            "Post Traumatic Stress Disorder",
+            "Tourette Syndrome",
+            "Ulcerative Colitis",
+            "Glaucoma",
+            "Epilepsy",
+            "Inflammatory Bowel Diseases",
+            "Parkinson Disease",
+            "Amyotrophic Lateral Sclerosis",
+            "Chronic Traumatic Encephalopathy",
+            "Anxiety",
+            "Depression",
+            "Insomnia",
+            "Autism",
+            "Opioid-use Disorder",
+            "Bipolar Disorder",
+            "Covid19",
+            "SARS-CoV Infection",
+            "COVID-19",
+            "Corona Virus Infection",
+            "Coronavirus"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    }
+  ],
+  "nextPageToken": "ZVJj7o2Elu8o3lp1WM2xob72mpOQJJxtY_Ws2vETkA"
+}

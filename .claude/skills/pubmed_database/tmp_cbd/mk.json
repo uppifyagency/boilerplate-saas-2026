@@ -1,0 +1,60 @@
+[
+  {
+    "pmid": "18025276",
+    "title": "Cannabidiol as a novel inhibitor of Id-1 gene expression in aggressive breast cancer cells.",
+    "authors": [
+      "McAllister SD",
+      "Christian RT",
+      "Horowitz MP",
+      "Garcia A",
+      "Desprez PY"
+    ],
+    "journal": "Molecular cancer therapeutics",
+    "pubdate": "2007 Nov",
+    "doi": null,
+    "abstract": "Invasion and metastasis of aggressive breast cancer cells is the final and fatal step during cancer progression, and is the least understood genetically. Clinically, there are still limited therapeutic interventions for aggressive and metastatic breast cancers available. Clearly, effective and nontoxic therapies are urgently required. Id-1, an inhibitor of basic helix-loop-helix transcription factors, has recently been shown to be a key regulator of the metastatic potential of breast and additional cancers. Using a mouse model, we previously determined that metastatic breast cancer cells became significantly less invasive in vitro and less metastatic in vivo when Id-1 was down-regulated by stable transduction with antisense Id-1. It is not possible at this point, however, to use antisense technology to reduce Id-1 expression in patients with metastatic breast cancer. Here, we report that cannabidiol (CBD), a cannabinoid with a low-toxicity profile, could down-regulate Id-1 expression in aggressive human breast cancer cells. The CBD concentrations effective at inhibiting Id-1 expression correlated with those used to inhibit the proliferative and invasive phenotype of breast cancer cells. CBD was able to inhibit Id-1 expression at the mRNA and protein level in a concentration-dependent fashion. These effects seemed to occur as the result of an inhibition of the Id-1 gene at the promoter level. Importantly, CBD did not inhibit invasiveness in cells that ectopically expressed Id-1. In conclusion, CBD represents the first nontoxic exogenous agent that can significantly decrease Id-1 expression in metastatic breast cancer cells leading to the down-regulation of tumor aggressiveness."
+  },
+  {
+    "pmid": "20859676",
+    "title": "Pathways mediating the effects of cannabidiol on the reduction of breast cancer cell proliferation, invasion, and metastasis.",
+    "authors": [
+      "McAllister SD",
+      "Murase R",
+      "Christian RT",
+      "Lau D",
+      "Zielinski AJ",
+      "Allison J",
+      "Almanza C",
+      "Pakdel A",
+      "Lee J",
+      "Limbad C",
+      "Liu Y",
+      "Debs RJ",
+      "Moore DH",
+      "Desprez PY"
+    ],
+    "journal": "Breast cancer research and treatment",
+    "pubdate": "2011 Aug",
+    "doi": "10.1007/s10549-010-1177-4",
+    "abstract": "Invasion and metastasis of aggressive breast cancer cells are the final and fatal steps during cancer progression. Clinically, there are still limited therapeutic interventions for aggressive and metastatic breast cancers available. Therefore, effective, targeted, and non-toxic therapies are urgently required. Id-1, an inhibitor of basic helix-loop-helix transcription factors, has recently been shown to be a key regulator of the metastatic potential of breast and additional cancers. We previously reported that cannabidiol (CBD), a cannabinoid with a low toxicity profile, down-regulated Id-1 gene expression in aggressive human breast cancer cells in culture. Using cell proliferation and invasion assays, cell flow cytometry to examine cell cycle and the formation of reactive oxygen species, and Western analysis, we determined pathways leading to the down-regulation of Id-1 expression by CBD and consequently to the inhibition of the proliferative and invasive phenotype of human breast cancer cells. Then, using the mouse 4T1 mammary tumor cell line and the ranksum test, two different syngeneic models of tumor metastasis to the lungs were chosen to determine whether treatment with CBD would reduce metastasis in vivo. We show that CBD inhibits human breast cancer cell proliferation and invasion through differential modulation of the extracellular signal-regulated kinase (ERK) and reactive oxygen species (ROS) pathways, and that both pathways lead to down-regulation of Id-1 expression. Moreover, we demonstrate that CBD up-regulates the pro-differentiation factor, Id-2. Using immune competent mice, we then show that treatment with CBD significantly reduces primary tumor mass as well as the size and number of lung metastatic foci in two models of metastasis. Our data demonstrate the efficacy of CBD in pre-clinical models of breast cancer. The results have the potential to lead to the development of novel non-toxic compounds for the treatment of breast cancer metastasis, and the information gained from these experiments broaden our knowledge of both Id-1 and cannabinoid biology as it pertains to cancer progression."
+  },
+  {
+    "pmid": "33912679",
+    "title": "Cannabidiol Treatment Results in a Common Gene Expression Response Across Aggressive Cancer Cells from Various Origins.",
+    "authors": [
+      "Desprez PY",
+      "Murase R",
+      "Limbad C",
+      "Woo RWL",
+      "Adrados I",
+      "Weitenthaler K",
+      "Soroceanu L",
+      "Salomonis N",
+      "McAllister SD"
+    ],
+    "journal": "Cannabis and cannabinoid research",
+    "pubdate": "2021 Apr",
+    "doi": "10.1089/can.2019.0081",
+    "abstract": "Background: We previously reported that cannabidiol (CBD), a cannabinoid with a low toxicity profile, downregulated the expression of the prometastatic gene inhibitor of DNA binding 1 (ID1) in cancer cells, leading to inhibition of tumor progression in vivo. While CBD is broadly used, including in the self-medication of cancer patients, and CBD-based therapies are undergoing clinical evaluation for cancer treatment, its mechanisms of action are still poorly understood. Methods: In this study, using microarray analysis and Western blot analysis for validation, we attempted to identify the full spectrum of genes regulated by CBD across various aggressive cancer cell lines, including the breast, brain, head and neck, and prostate. Results: We confirmed that ID1 was a major target downregulated by CBD and also discovered that CBD inhibited FOXM1 (Forkhead box M1), a transcriptional activator involved in cell proliferation, while simultaneously upregulating GDF15 (growth differentiation factor 15), a cytokine associated with tissue differentiation. Conclusion: Our results suggest that, by modulating expression of shared key cancer-driving genes, CBD could represent a promising nontoxic therapeutic for treating tumors of various origins."
+  }
+]

@@ -1,0 +1,280 @@
+[
+  {
+    "pmid": "35605606",
+    "title": "Therapeutic targeting of prenatal pontine ID1 signaling in diffuse midline glioma.",
+    "authors": [
+      "Messinger D",
+      "Harris MK",
+      "Cummings JR",
+      "Thomas C",
+      "Yang T",
+      "Sweha SR",
+      "Woo R",
+      "Siddaway R",
+      "Burkert M",
+      "Stallard S",
+      "Qin T",
+      "Mullan B",
+      "Siada R",
+      "Ravindran R",
+      "Niculcea M",
+      "Dowling AR",
+      "Bradin J",
+      "Ginn KF",
+      "Gener MAH",
+      "Dorris K",
+      "Vitanza NA",
+      "Schmidt SV",
+      "Spitzer J",
+      "Li J",
+      "Filbin MG",
+      "Cao X",
+      "Castro MG",
+      "Lowenstein PR",
+      "Mody R",
+      "Chinnaiyan A",
+      "Desprez PY",
+      "McAllister S",
+      "Dun MD",
+      "Hawkins C",
+      "Waszak SM",
+      "Venneti S",
+      "Koschmann C",
+      "Yadav VN"
+    ],
+    "journal": "Neuro-oncology",
+    "pubdate": "2023 Jan 05",
+    "doi": "10.1093/neuonc/noac141",
+    "abstract": "BACKGROUND: Diffuse midline gliomas (DMG) are highly invasive brain tumors with rare survival beyond two years past diagnosis and limited understanding of the mechanism behind tumor invasion. Previous reports demonstrate upregulation of the protein ID1 with H3K27M and ACVR1 mutations in DMG, but this has not been confirmed in human tumors or therapeutically targeted.\nMETHODS: Whole exome, RNA, and ChIP-sequencing was performed on the ID1 locus in DMG tissue. Scratch-assay migration and transwell invasion assays of cultured cells were performed following shRNA-mediated ID1-knockdown. In vitro and in vivo genetic and pharmacologic [cannabidiol (CBD)] inhibition of ID1 on DMG tumor growth was assessed. Patient-reported CBD dosing information was collected.\nRESULTS: Increased ID1 expression in human DMG and in utero electroporation (IUE) murine tumors is associated with H3K27M mutation and brainstem location. ChIP-sequencing indicates ID1 regulatory regions are epigenetically active in human H3K27M-DMG tumors and prenatal pontine cells. Higher ID1-expressing astrocyte-like DMG cells share a transcriptional program with oligo/astrocyte-precursor cells (OAPCs) from the developing human brain and demonstrate upregulation of the migration regulatory protein SPARCL1. Genetic and pharmacologic (CBD) suppression of ID1 decreases tumor cell invasion/migration and tumor growth in H3.3/H3.1K27M PPK-IUE and human DIPGXIIIP* in vivo models of pHGG. The effect of CBD on cell proliferation appears to be non-ID1 mediated. Finally, we collected patient-reported CBD treatment data, finding that a clinical trial to standardize dosing may be beneficial.\nCONCLUSIONS: H3K27M-mediated re-activation of ID1 in DMG results in a SPARCL1+ migratory transcriptional program that is therapeutically targetable with CBD."
+  },
+  {
+    "pmid": "35356807",
+    "title": "Cannabidiol inhibits RAD51 and sensitizes glioblastoma to temozolomide in multiple orthotopic tumor models.",
+    "authors": [
+      "Soroceanu L",
+      "Singer E",
+      "Dighe P",
+      "Sidorov M",
+      "Limbad C",
+      "Rodriquez-Brotons A",
+      "Rix P",
+      "Woo RWL",
+      "Dickinson L",
+      "Desprez PY",
+      "McAllister SD"
+    ],
+    "journal": "Neuro-oncology advances",
+    "pubdate": "2022",
+    "doi": "10.1093/noajnl/vdac019",
+    "abstract": "BACKGROUND: Cannabidiol (CBD), a nonpsychoactive cannabinoid with a low toxicity profile, has been shown to produce antitumor activity across cancers in part through selective production of reactive oxygen species (ROS) in tumor cells. The alkylating agent, temozolomide (TMZ), is standard of care for treatment of glioblastoma (GBM). It can trigger increased ROS to induce DNA damage. It has also been reported that downregulating the expression of RAD51, an important DNA damage repair protein, leads to sensitization of GBM to TMZ.\nMETHODS: We determined the extent to which CBD enhanced the antitumor activity of TMZ in multiple orthotopic models of GBM. In addition, we investigated the potential for CBD to enhance the antitumor activity of TMZ through production of ROS and modulation of DNA repair pathways.\nRESULTS: CBD enhanced the activity of TMZ in U87 MG and U251 GBM cell lines and in patient-derived primary GBM163 cells leading to stimulation of ROS, activation of the ROS sensor AMP-activated protein kinase (AMPK), and upregulation of the autophagy marker LC3A. CBD produced a sensitization of U87 and GBM163-derived intracranial (i.c.) tumors to TMZ and significantly increased survival of tumor-bearing mice. However, these effects were not observed in orthotopic models derived from GBM with intact methylguanine methyltransferase (MGMT) expression. We further demonstrate that CBD inhibited RAD51 expression in MGMT-methylated models of GBM, providing a potential mechanism for tumor sensitization to TMZ by CBD.\nCONCLUSION: These data support the potential therapeutic benefits of using CBD to enhance the antitumor activity of TMZ in GBM patients."
+  },
+  {
+    "pmid": "34850900",
+    "title": "Cannabinoid Cancer Biology and Prevention.",
+    "authors": [
+      "McAllister SD",
+      "Abood ME",
+      "Califano J",
+      "Guzm\u00e1n M"
+    ],
+    "journal": "Journal of the National Cancer Institute. Monographs",
+    "pubdate": "2021 Nov 28",
+    "doi": "10.1093/jncimonographs/lgab008",
+    "abstract": "Plant-based, synthetic, and endogenous cannabinoids have been shown to control a diverse array of biological processes, including regulation of cell fate across cancers. Their promise as broad-based antitumor agents in preclinical models has led to the initiation of pilot clinical trials. Session 5 of the National Cancer Institute's Cannabis, Cannabinoids and Cancer Research Symposium provides an overview of this research topic. Overall, the presentations highlight cannabinoid signal transduction and specific molecular mechanisms underlying cannabinoid antitumor activity. They also demonstrate the broad-based antitumor activity of the plant-based, synthetic, and endogenous cannabinoid compounds. Importantly, evidence is presented demonstrating when cannabinoids may be contraindicated as a treatment for cancer, as in the case of human papilloma virus-meditated oropharynx cancer or potentially other p38 MAPK pathway-driven cancers. Finally, it is discussed that a key to advancing cannabinoids into the clinic is to conduct well-designed, large-scale clinical trials to determine whether cannabinoids are effective antitumor agents in cancer patients."
+  },
+  {
+    "pmid": "33912679",
+    "title": "Cannabidiol Treatment Results in a Common Gene Expression Response Across Aggressive Cancer Cells from Various Origins.",
+    "authors": [
+      "Desprez PY",
+      "Murase R",
+      "Limbad C",
+      "Woo RWL",
+      "Adrados I",
+      "Weitenthaler K",
+      "Soroceanu L",
+      "Salomonis N",
+      "McAllister SD"
+    ],
+    "journal": "Cannabis and cannabinoid research",
+    "pubdate": "2021 Apr",
+    "doi": "10.1089/can.2019.0081",
+    "abstract": "Background: We previously reported that cannabidiol (CBD), a cannabinoid with a low toxicity profile, downregulated the expression of the prometastatic gene inhibitor of DNA binding 1 (ID1) in cancer cells, leading to inhibition of tumor progression in vivo. While CBD is broadly used, including in the self-medication of cancer patients, and CBD-based therapies are undergoing clinical evaluation for cancer treatment, its mechanisms of action are still poorly understood. Methods: In this study, using microarray analysis and Western blot analysis for validation, we attempted to identify the full spectrum of genes regulated by CBD across various aggressive cancer cell lines, including the breast, brain, head and neck, and prostate. Results: We confirmed that ID1 was a major target downregulated by CBD and also discovered that CBD inhibited FOXM1 (Forkhead box M1), a transcriptional activator involved in cell proliferation, while simultaneously upregulating GDF15 (growth differentiation factor 15), a cytokine associated with tissue differentiation. Conclusion: Our results suggest that, by modulating expression of shared key cancer-driving genes, CBD could represent a promising nontoxic therapeutic for treating tumors of various origins."
+  },
+  {
+    "pmid": "27087608",
+    "title": "Suppression of invasion and metastasis in aggressive salivary cancer cells through targeted inhibition of ID1 gene expression.",
+    "authors": [
+      "Murase R",
+      "Sumida T",
+      "Kawamura R",
+      "Onishi-Ishikawa A",
+      "Hamakawa H",
+      "McAllister SD",
+      "Desprez PY"
+    ],
+    "journal": "Cancer letters",
+    "pubdate": "2016 Jul 10",
+    "doi": "10.1016/j.canlet.2016.04.021",
+    "abstract": "Salivary gland cancer (SGC) represents the most common malignancy in the head and neck region, and often metastasizes to the lungs. The helix-loop-helix ID1 protein has been shown to control metastatic progression in many types of cancers. Using two different approaches to target the expression of ID1 (genetic knockdown and progesterone receptor introduction combined with progesterone treatment), we previously determined that the aggressiveness of salivary gland tumor ACCM cells in culture was suppressed. Here, using the same approaches to target ID1 expression, we investigated the ability of ACCM cells to generate lung metastatic foci in nude mice. Moreover, since both approaches would be challenging for applications in humans, we added a third approach, i.e., treatment of mice with a non-toxic cannabinoid compound known to down-regulate ID1 gene expression. All approaches aimed at targeting the pro-metastatic ID1 gene led to a significant reduction in the formation of lung metastatic foci. Therefore, targeting a key transcriptional regulator using different means results in the same reduction of the metastatic spread of SGC cells in animal models, suggesting a novel approach for the treatment of patients with aggressive SGC."
+  },
+  {
+    "pmid": "25916739",
+    "title": "The Antitumor Activity of Plant-Derived Non-Psychoactive Cannabinoids.",
+    "authors": [
+      "McAllister SD",
+      "Soroceanu L",
+      "Desprez PY"
+    ],
+    "journal": "Journal of neuroimmune pharmacology : the official journal of the Society on NeuroImmune Pharmacology",
+    "pubdate": "2015 Jun",
+    "doi": "10.1007/s11481-015-9608-y",
+    "abstract": "As a therapeutic agent, most people are familiar with the palliative effects of the primary psychoactive constituent of Cannabis sativa (CS), \u0394(9)-tetrahydrocannabinol (THC), a molecule active at both the cannabinoid 1 (CB1) and cannabinoid 2 (CB2) receptor subtypes. Through the activation primarily of CB1 receptors in the central nervous system, THC can reduce nausea, emesis and pain in cancer patients undergoing chemotherapy. During the last decade, however, several studies have now shown that CB1 and CB2 receptor agonists can act as direct antitumor agents in a variety of aggressive cancers. In addition to THC, there are many other cannabinoids found in CS, and a majority produces little to no psychoactivity due to the inability to activate cannabinoid receptors. For example, the second most abundant cannabinoid in CS is the non-psychoactive cannabidiol (CBD). Using animal models, CBD has been shown to inhibit the progression of many types of cancer including glioblastoma (GBM), breast, lung, prostate and colon cancer. This review will center on mechanisms by which CBD, and other plant-derived cannabinoids inefficient at activating cannabinoid receptors, inhibit tumor cell viability, invasion, metastasis, angiogenesis, and the stem-like potential of cancer cells. We will also discuss the ability of non-psychoactive cannabinoids to induce autophagy and apoptotic-mediated cancer cell death, and enhance the activity of first-line agents commonly used in cancer treatment."
+  },
+  {
+    "pmid": "24910342",
+    "title": "Targeting multiple cannabinoid anti-tumour pathways with a resorcinol derivative leads to inhibition of advanced stages of breast cancer.",
+    "authors": [
+      "Murase R",
+      "Kawamura R",
+      "Singer E",
+      "Pakdel A",
+      "Sarma P",
+      "Judkins J",
+      "Elwakeel E",
+      "Dayal S",
+      "Martinez-Martinez E",
+      "Amere M",
+      "Gujjar R",
+      "Mahadevan A",
+      "Desprez PY",
+      "McAllister SD"
+    ],
+    "journal": "British journal of pharmacology",
+    "pubdate": "2014 Oct",
+    "doi": "10.1111/bph.12803",
+    "abstract": "BACKGROUND AND PURPOSE: The psychoactive cannabinoid \u0394(9) -tetrahydrocannabinol (THC) and the non-psychoactive cannabinoid cannabidiol (CBD) can both reduce cancer progression, each through distinct anti-tumour pathways. Our goal was to discover a compound that could efficiently target both cannabinoid anti-tumour pathways.\nEXPERIMENTAL APPROACH: To measure breast cancer cell proliferation/viability and invasion, MTT and Boyden chamber assays were used. Modulation of reactive oxygen species (ROS) and apoptosis was measured using dichlorodihydrofluorescein and annexin/propidium iodide, respectively, in combination with cell flow cytometry. Changes in protein levels were evaluated using Western analysis. Orthotopic and i.v. mouse models of breast cancer metastasis were used to test the activity of cannabinoids in vivo.\nKEY RESULTS: CBD reduced breast cancer metastasis in advanced stages of the disease as the direct result of down-regulating the transcriptional regulator Id1. However, this was associated with moderate increases in survival. We therefore screened for analogues that could co-target cannabinoid anti-tumour pathways (CBD- and THC-associated) and discovered the compound O-1663. This analogue inhibited Id1, produced a marked stimulation of ROS, up-regulated autophagy and induced apoptosis. Of all the compounds tested, it was the most potent at inhibiting breast cancer cell proliferation and invasion in culture and metastasis in vivo.\nCONCLUSIONS AND IMPLICATIONS: O-1663 prolonged survival in advanced stages of breast cancer metastasis. Developing compounds that can simultaneously target multiple cannabinoid anti-tumour pathways efficiently may provide a novel approach for the treatment of patients with metastatic breast cancer."
+  },
+  {
+    "pmid": "24117398",
+    "title": "Cannabidiol inhibits paclitaxel-induced neuropathic pain through 5-HT(1A) receptors without diminishing nervous system function or chemotherapy efficacy.",
+    "authors": [
+      "Ward SJ",
+      "McAllister SD",
+      "Kawamura R",
+      "Murase R",
+      "Neelakantan H",
+      "Walker EA"
+    ],
+    "journal": "British journal of pharmacology",
+    "pubdate": "2014 Feb",
+    "doi": "10.1111/bph.12439",
+    "abstract": "BACKGROUND AND PURPOSE: Paclitaxel (PAC) is associated with chemotherapy-induced neuropathic pain (CIPN) that can lead to the cessation of treatment in cancer patients even in the absence of alternate therapies. We previously reported that chronic administration of the non-psychoactive cannabinoid cannabidiol (CBD) prevents PAC-induced mechanical and thermal sensitivity in mice. Hence, we sought to determine receptor mechanisms by which CBD inhibits CIPN and whether CBD negatively effects nervous system function or chemotherapy efficacy.\nEXPERIMENTAL APPROACH: The ability of acute CBD pretreatment to prevent PAC-induced mechanical sensitivity was assessed, as was the effect of CBD on place conditioning and on an operant-conditioned learning and memory task. The potential interaction of CBD and PAC on breast cancer cell viability was determined using the MTT assay.\nKEY RESULTS: PAC-induced mechanical sensitivity was prevented by administration of CBD (2.5 - 10\u2009mg\u00b7kg\u207b\u00b9) in female C57Bl/6 mice. This effect was reversed by co-administration of the 5-HT(1A) antagonist WAY 100635, but not the CB\u2081 antagonist SR141716 or the CB\u2082 antagonist SR144528. CBD produced no conditioned rewarding effects and did not affect conditioned learning and memory. Also, CBD + PAC combinations produce additive to synergistic inhibition of breast cancer cell viability.\nCONCLUSIONS AND IMPLICATIONS: Our data suggest that CBD is protective against PAC-induced neurotoxicity mediated in part by the 5-HT(1A) receptor system. Furthermore, CBD treatment was devoid of conditioned rewarding effects or cognitive impairment and did not attenuate PAC-induced inhibition of breast cancer cell viability. Hence, adjunct treatment with CBD during PAC chemotherapy may be safe and effective in the prevention or attenuation of CIPN."
+  },
+  {
+    "pmid": "23243024",
+    "title": "Id-1 is a key transcriptional regulator of glioblastoma aggressiveness and a novel therapeutic target.",
+    "authors": [
+      "Soroceanu L",
+      "Murase R",
+      "Limbad C",
+      "Singer E",
+      "Allison J",
+      "Adrados I",
+      "Kawamura R",
+      "Pakdel A",
+      "Fukuyo Y",
+      "Nguyen D",
+      "Khan S",
+      "Arauz R",
+      "Yount GL",
+      "Moore DH",
+      "Desprez PY",
+      "McAllister SD"
+    ],
+    "journal": "Cancer research",
+    "pubdate": "2013 Mar 01",
+    "doi": "10.1158/0008-5472.CAN-12-1943",
+    "abstract": "Glioblastoma is the most common form of primary adult brain tumors. A majority of glioblastomas grow invasively into distant brain tissue, leading to tumor recurrence, which is ultimately incurable. It is, therefore, essential to discover master regulators that control glioblastoma invasiveness and target them therapeutically. We show here that the transcriptional regulator Id-1 plays a critical role in modulating the invasiveness of glioblastoma cell lines and primary glioblastoma cells. Id-1 expression levels positively correlate with glioma cell invasiveness in culture and with histopathologic grades in patient biopsies. Id-1 knockdown dramatically reduces glioblastoma cell invasion that is accompanied by profound morphologic changes and robust reduction in expression levels of \"mesenchymal\" markers, as well as inhibition of self-renewal potential and downregulation of glioma stem cell markers. Importantly, genetic knockdown of Id-1 leads to a significant increase in survival in an orthotopic model of human glioblastoma. Furthermore, we show that a nontoxic compound, cannabidiol, significantly downregulates Id-1 gene expression and associated glioma cell invasiveness and self-renewal. In addition, cannabidiol significantly inhibits the invasion of glioblastoma cells through an organotypic brain slice and glioma progression in vivo. Our results suggest that Id-1 regulates multiple tumor-promoting pathways in glioblastoma and that drugs targeting Id-1 represent a novel and promising strategy for improving the therapy and outcome of patients with glioblastoma."
+  },
+  {
+    "pmid": "20859676",
+    "title": "Pathways mediating the effects of cannabidiol on the reduction of breast cancer cell proliferation, invasion, and metastasis.",
+    "authors": [
+      "McAllister SD",
+      "Murase R",
+      "Christian RT",
+      "Lau D",
+      "Zielinski AJ",
+      "Allison J",
+      "Almanza C",
+      "Pakdel A",
+      "Lee J",
+      "Limbad C",
+      "Liu Y",
+      "Debs RJ",
+      "Moore DH",
+      "Desprez PY"
+    ],
+    "journal": "Breast cancer research and treatment",
+    "pubdate": "2011 Aug",
+    "doi": "10.1007/s10549-010-1177-4",
+    "abstract": "Invasion and metastasis of aggressive breast cancer cells are the final and fatal steps during cancer progression. Clinically, there are still limited therapeutic interventions for aggressive and metastatic breast cancers available. Therefore, effective, targeted, and non-toxic therapies are urgently required. Id-1, an inhibitor of basic helix-loop-helix transcription factors, has recently been shown to be a key regulator of the metastatic potential of breast and additional cancers. We previously reported that cannabidiol (CBD), a cannabinoid with a low toxicity profile, down-regulated Id-1 gene expression in aggressive human breast cancer cells in culture. Using cell proliferation and invasion assays, cell flow cytometry to examine cell cycle and the formation of reactive oxygen species, and Western analysis, we determined pathways leading to the down-regulation of Id-1 expression by CBD and consequently to the inhibition of the proliferative and invasive phenotype of human breast cancer cells. Then, using the mouse 4T1 mammary tumor cell line and the ranksum test, two different syngeneic models of tumor metastasis to the lungs were chosen to determine whether treatment with CBD would reduce metastasis in vivo. We show that CBD inhibits human breast cancer cell proliferation and invasion through differential modulation of the extracellular signal-regulated kinase (ERK) and reactive oxygen species (ROS) pathways, and that both pathways lead to down-regulation of Id-1 expression. Moreover, we demonstrate that CBD up-regulates the pro-differentiation factor, Id-2. Using immune competent mice, we then show that treatment with CBD significantly reduces primary tumor mass as well as the size and number of lung metastatic foci in two models of metastasis. Our data demonstrate the efficacy of CBD in pre-clinical models of breast cancer. The results have the potential to lead to the development of novel non-toxic compounds for the treatment of breast cancer metastasis, and the information gained from these experiments broaden our knowledge of both Id-1 and cannabinoid biology as it pertains to cancer progression."
+  },
+  {
+    "pmid": "20053780",
+    "title": "Cannabidiol enhances the inhibitory effects of delta9-tetrahydrocannabinol on human glioblastoma cell proliferation and survival.",
+    "authors": [
+      "Marcu JP",
+      "Christian RT",
+      "Lau D",
+      "Zielinski AJ",
+      "Horowitz MP",
+      "Lee J",
+      "Pakdel A",
+      "Allison J",
+      "Limbad C",
+      "Moore DH",
+      "Yount GL",
+      "Desprez PY",
+      "McAllister SD"
+    ],
+    "journal": "Molecular cancer therapeutics",
+    "pubdate": "2010 Jan",
+    "doi": "10.1158/1535-7163.MCT-09-0407",
+    "abstract": "The cannabinoid 1 (CB(1)) and cannabinoid 2 (CB(2)) receptor agonist Delta(9)-tetrahydrocannabinol (THC) has been shown to be a broad-range inhibitor of cancer in culture and in vivo, and is currently being used in a clinical trial for the treatment of glioblastoma. It has been suggested that other plant-derived cannabinoids, which do not interact efficiently with CB(1) and CB(2) receptors, can modulate the actions of Delta(9)-THC. There are conflicting reports, however, as to what extent other cannabinoids can modulate Delta(9)-THC activity, and most importantly, it is not clear whether other cannabinoid compounds can either potentiate or inhibit the actions of Delta(9)-THC. We therefore tested cannabidiol, the second most abundant plant-derived cannabinoid, in combination with Delta(9)-THC. In the U251 and SF126 glioblastoma cell lines, Delta(9)-THC and cannabidiol acted synergistically to inhibit cell proliferation. The treatment of glioblastoma cells with both compounds led to significant modulations of the cell cycle and induction of reactive oxygen species and apoptosis as well as specific modulations of extracellular signal-regulated kinase and caspase activities. These specific changes were not observed with either compound individually, indicating that the signal transduction pathways affected by the combination treatment were unique. Our results suggest that the addition of cannabidiol to Delta(9)-THC may improve the overall effectiveness of Delta(9)-THC in the treatment of glioblastoma in cancer patients."
+  },
+  {
+    "pmid": "18025276",
+    "title": "Cannabidiol as a novel inhibitor of Id-1 gene expression in aggressive breast cancer cells.",
+    "authors": [
+      "McAllister SD",
+      "Christian RT",
+      "Horowitz MP",
+      "Garcia A",
+      "Desprez PY"
+    ],
+    "journal": "Molecular cancer therapeutics",
+    "pubdate": "2007 Nov",
+    "doi": null,
+    "abstract": "Invasion and metastasis of aggressive breast cancer cells is the final and fatal step during cancer progression, and is the least understood genetically. Clinically, there are still limited therapeutic interventions for aggressive and metastatic breast cancers available. Clearly, effective and nontoxic therapies are urgently required. Id-1, an inhibitor of basic helix-loop-helix transcription factors, has recently been shown to be a key regulator of the metastatic potential of breast and additional cancers. Using a mouse model, we previously determined that metastatic breast cancer cells became significantly less invasive in vitro and less metastatic in vivo when Id-1 was down-regulated by stable transduction with antisense Id-1. It is not possible at this point, however, to use antisense technology to reduce Id-1 expression in patients with metastatic breast cancer. Here, we report that cannabidiol (CBD), a cannabinoid with a low-toxicity profile, could down-regulate Id-1 expression in aggressive human breast cancer cells. The CBD concentrations effective at inhibiting Id-1 expression correlated with those used to inhibit the proliferative and invasive phenotype of breast cancer cells. CBD was able to inhibit Id-1 expression at the mRNA and protein level in a concentration-dependent fashion. These effects seemed to occur as the result of an inhibition of the Id-1 gene at the promoter level. Importantly, CBD did not inhibit invasiveness in cells that ectopically expressed Id-1. In conclusion, CBD represents the first nontoxic exogenous agent that can significantly decrease Id-1 expression in metastatic breast cancer cells leading to the down-regulation of tumor aggressiveness."
+  },
+  {
+    "pmid": "16078104",
+    "title": "Cannabinoids selectively inhibit proliferation and induce death of cultured human glioblastoma multiforme cells.",
+    "authors": [
+      "McAllister SD",
+      "Chan C",
+      "Taft RJ",
+      "Luu T",
+      "Abood ME",
+      "Moore DH",
+      "Aldape K",
+      "Yount G"
+    ],
+    "journal": "Journal of neuro-oncology",
+    "pubdate": "2005 Aug",
+    "doi": null,
+    "abstract": "Normal tissue toxicity limits the efficacy of current treatment modalities for glioblastoma multiforme (GBM). We evaluated the influence of cannabinoids on cell proliferation, death, and morphology of human GBM cell lines and in primary human glial cultures, the normal cells from which GBM tumors arise. The influence of a plant derived cannabinoid agonist, Delta(9)-tetrahydrocannabinol Delta(9)-THC), and a potent synthetic cannabinoid agonist, WIN 55,212-2, were compared using time lapse microscopy. We discovered that Delta(9)-THC decreases cell proliferation and increases cell death of human GBM cells more rapidly than WIN 55,212-2. Delta(9)-THC was also more potent at inhibiting the proliferation of GBM cells compared to WIN 55,212-2. The effects of Delta(9)-THC and WIN 55,212-2 on the GBM cells were partially the result of cannabinoid receptor activation. The same concentration of Delta(9)-THC that significantly inhibits proliferation and increases death of human GBM cells has no significant impact on human primary glial cultures. Evidence of selective efficacy with WIN 55,212-2 was also observed but the selectivity was less profound, and the synthetic agonist produced a greater disruption of normal cell morphology compared to Delta(9)-THC."
+  }
+]
